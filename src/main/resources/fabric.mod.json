@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "cenafacil",
+  "version": "1.0.0",
+  "name": "Cena Fácil",
+  "description": "Grave atores e câmeras com poucas teclas.",
+  "environment": "client",
+  "entrypoints": { "client": ["cenafacil.CenaFacil"] },
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "fabric-api": "*", "java": ">=17" }
+}
